@@ -6,9 +6,9 @@ import RegisterPage from './components/RegisterPage/RegisterPage';
 import SearchPage from './components/SearchPage/SearchPage';
 import 'bootstrap/dist/css/bootstrap.min.css';
 import './App.css';
-import Navbar from './components/Navbar/Navbar';
+// import Navbar from './components/Navbar/Navbar';
 function App() {
-  const navigate = useNavigate();
+  // const navigate = useNavigate();
   return (
 		<>
         <Navbar/>
